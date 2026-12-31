@@ -1,0 +1,14 @@
+VERIFICACION FORMAL LEAN 4.36.0 + MATHLIB — TEOREMA #3957 DE MILO (equivalenciaPuente)
+Fecha: 2026-12-31 (Honda, Tolima, Colombia)
+Paquete: 242_Teorema_3957_EquivalenciaPuente_Matriz8568
+Toolchain: leanprover/lean4:v4.36.0
+Ejecucion: en serie (LEAN_NUM_THREADS=1, lean -j 1)
+EXIT_CODE = 0
+sorry = 0 | sorryAx = 0 | native_decide = 0
+
+--- Salida exacta de #print axioms (Teorema3957EquivalenciaPuenteVerificado.lean) ---
+'MILO.T3.equivalenciaPuente' does not depend on any axioms
+'MILO.T3.motor1_ida_equivalencia' does not depend on any axioms
+'MILO.T3.motor2_vuelta_equivalencia' does not depend on any axioms
+'MILO.T3.motor3_transporte_cierre' does not depend on any axioms
+'MILO.T3.teorema_maestro_3957' does not depend on any axioms
